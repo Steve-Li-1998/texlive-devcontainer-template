@@ -32,7 +32,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: pdf
-          path: "*.pdf"
+          path: "out/*.pdf"
           retention-days: 7
 
       # A failed build keeps the whole working directory (without .git): logs, intermediate

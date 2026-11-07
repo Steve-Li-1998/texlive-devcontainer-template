@@ -12,6 +12,6 @@ build-pdf:
   artifacts:
     when: always
     paths:
-      - "*.pdf"
+      - "out/*.pdf"
       - failed-build.tar.gz
     expire_in: 1 week
